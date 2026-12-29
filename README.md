@@ -52,7 +52,13 @@ Sensor and maintenance data were aggregated separately by unit before joining, t
 
 ## Dashboard
 
-![HomeTech Excel dashboard, rental property energy overview, valid readings and monthly observed energy](HomeTech_Dashboard.png)
+![HomeTech dashboard view 1, energy overview](HomeTech_View_1_Updated.png)
+
+![HomeTech dashboard view 2, occupancy and HVAC](HomeTech_View_2_Updated.png)
+
+![HomeTech dashboard view 3, maintenance](HomeTech_View_3_Updated.png)
+
+![HomeTech dashboard view 4, comfort and scenario](HomeTech_View_4_Updated.png)
 
 The Excel dashboard reports valid readings, observed and screened energy in source units, and monthly recorded samples, with the unconfirmed-units caveat on the page.
 
